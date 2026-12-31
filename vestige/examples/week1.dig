@@ -1,0 +1,40 @@
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 100
+
+;; QUESTION SECTION:
+;www.example.test.			IN	A
+
+;; ANSWER SECTION:
+www.example.test.		300	IN	A	203.0.113.10
+
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 100
+
+;; QUESTION SECTION:
+;shop.example.test.			IN	A
+
+;; ANSWER SECTION:
+shop.example.test.		300	IN	A	203.0.113.10
+
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 100
+
+;; QUESTION SECTION:
+;api.example.test.			IN	A
+
+;; ANSWER SECTION:
+api.example.test.		300	IN	A	203.0.113.10
+
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 100
+
+;; QUESTION SECTION:
+;admin.example.test.			IN	A
+
+;; ANSWER SECTION:
+admin.example.test.		300	IN	A	203.0.113.10
+
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 100
+
+;; QUESTION SECTION:
+;old.example.test.			IN	A
+
+;; ANSWER SECTION:
+old.example.test.		300	IN	CNAME	retired-app.hosting.example.net.
+

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" start="1793610000">
+<scaninfo type="syn" protocol="tcp" services="1-10000"/>
+<host><status state="up"/><address addr="203.0.113.10" addrtype="ipv4"/>
+<ports><extraports state="closed" count="9996"/>
+<port protocol="tcp" portid="22"><state state="open"/><service name="x" product="OpenSSH" version="9.2p1" method="probed"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="x" product="nginx" version="1.22.1" method="probed"/></port>
+<port protocol="tcp" portid="6379"><state state="open"/><service name="x" product="Redis key-value store" version="7.0.11" method="probed"/></port>
+<port protocol="tcp" portid="8080"><state state="open"/><service name="x" product="Jetty" version="9.4.51" method="probed"/></port>
+</ports></host>
+<runstats><finished time="1793610000"/></runstats>
+</nmaprun>

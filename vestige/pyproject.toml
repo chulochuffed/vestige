@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vestige-recon"
+version = "0.1.0"
+description = "Coverage-aware evidence engine for penetration test reconnaissance"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.scripts]
+vestige = "vestige.cli:main"
+
+[tool.setuptools]
+packages = ["vestige", "vestige.collectors", "vestige.data"]
+
+[tool.setuptools.package-data]
+vestige = ["data/*.json"]

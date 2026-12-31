@@ -1,0 +1,7 @@
+subject=CN = www.example.test
+issuer=CN = Example Test CA
+notBefore=Sep  1 00:00:00 2026 GMT
+notAfter=Nov 30 23:59:59 2026 GMT
+sha256 Fingerprint=AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB:AB
+X509v3 Subject Alternative Name: 
+    DNS:www.example.test, DNS:shop.example.test

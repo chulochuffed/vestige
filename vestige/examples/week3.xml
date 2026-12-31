@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" start="1794819600">
+<scaninfo type="syn" protocol="tcp" services="22,443,6379"/>
+<host><status state="up"/><address addr="203.0.113.10" addrtype="ipv4"/>
+<ports><extraports state="closed" count="0"/>
+<port protocol="tcp" portid="22"><state state="open"/><service name="x" product="OpenSSH" version="9.2p1" method="probed"/></port>
+<port protocol="tcp" portid="443"><state state="open"/><service name="x" product="nginx" version="1.22.1" method="probed"/></port>
+<port protocol="tcp" portid="6379"><state state="closed"/></port>
+</ports></host>
+<runstats><finished time="1794819600"/></runstats>
+</nmaprun>
